@@ -258,7 +258,7 @@ button.chip.pick.soldout{opacity:.48; text-decoration:line-through; cursor:not-a
       return item.shippingIncluded === false ? (p + FIXED_SHIP_KRW) : p;
     }
     var jpy = Number(item.jpy) || 0;
-    var rate = Number(item.rate) > 0 ? Number(item.rate) : 9.5;
+    var rate = Math.max(8.5, Number(item.rate) > 0 ? Number(item.rate) : 9.5);
     var margin = Number(item.margin) >= 0 ? Number(item.margin) : 10;
     if (jpy > 0) {
       var raw = Math.round(jpy * rate) * (1 + margin / 100) + FIXED_SHIP_KRW;
