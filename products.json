@@ -37,7 +37,8 @@
     "url": "https://www.isseymiyake.com/products/bb63ag251",
     "orderUrl": "https://madam.chform.co.kr/Customer/orderForm/268",
     "manual": true,
-    "checkedAt": "2026-12-05T07:21:15.202Z"
+    "checkedAt": "2026-12-05T07:21:15.202Z",
+    "shippingIncluded": true
   },
   {
     "id": "p_bb63ag402",
@@ -49,6 +50,7 @@
     "url": "https://www.isseymiyake.com/products/bb63ag402",
     "orderUrl": "https://madam.chform.co.kr/Customer/orderForm/268",
     "manual": true,
-    "checkedAt": "2026-12-05T07:20:00.346Z"
+    "checkedAt": "2026-12-05T07:20:00.346Z",
+    "shippingIncluded": true
   }
 ]

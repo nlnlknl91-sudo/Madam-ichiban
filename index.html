@@ -250,6 +250,23 @@ button.chip.pick.soldout{opacity:.48; text-decoration:line-through; cursor:not-a
     if (text != null) n.textContent = String(text);
     return n;
   }
+  var FIXED_SHIP_KRW = 10000;
+  function itemDisplayPrice(item){
+    if (!item || typeof item !== 'object') return 0;
+    var p = Number(String(item.price == null ? '' : item.price).replace(/[^0-9.-]/g, '')) || 0;
+    if (p > 0) {
+      return item.shippingIncluded === false ? (p + FIXED_SHIP_KRW) : p;
+    }
+    var jpy = Number(item.jpy) || 0;
+    var rate = Number(item.rate) > 0 ? Number(item.rate) : 9.5;
+    var margin = Number(item.margin) >= 0 ? Number(item.margin) : 10;
+    if (jpy > 0) {
+      var raw = Math.round(jpy * rate) * (1 + margin / 100) + FIXED_SHIP_KRW;
+      return Math.ceil(raw / 100) * 100;
+    }
+    return 0;
+  }
+
   function won(v){
     var n = Number(String(v == null ? '' : v).replace(/[^0-9.-]/g, ''));
     if (!isFinite(n) || n <= 0) return '';
@@ -573,7 +590,7 @@ button.chip.pick.soldout{opacity:.48; text-decoration:line-through; cursor:not-a
       card.appendChild(dl);
     }
 
-    var price = won(item.price);
+    var price = won(itemDisplayPrice(item));
     if (price || item.soldOut !== true) {
       var pb = mk('div', 'pricebox');
       if (price) {
@@ -717,7 +734,7 @@ button.chip.pick.soldout{opacity:.48; text-decoration:line-through; cursor:not-a
       meta.appendChild(mk('em', item.soldOut === true ? 'out' : null, subText));
       b.appendChild(meta);
 
-      var price = won(item.price);
+      var price = won(itemDisplayPrice(item));
       b.appendChild(mk('div', 'pright', price ? price + '원' : ''));
       b.appendChild(mk('span', 'arrow', '›'));
       b.addEventListener('touchstart', function(){ b.classList.add('pressing'); }, { passive: true });
