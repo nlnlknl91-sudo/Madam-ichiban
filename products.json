@@ -1,0 +1,54 @@
+[
+  {
+    "id": "p_bb63ag251",
+    "name": "이세이미야케 바오바오 FOSSETTE (BB63AG251)",
+    "price": 1195800,
+    "options": {
+      "colors": [
+        {
+          "name": "MATTE BLACK (no.16)",
+          "image": "p_bb63ag251_c1.jpg",
+          "price_jpy": 0,
+          "soldOut": false
+        },
+        {
+          "name": "CORAL RED (no.34)",
+          "image": "p_bb63ag251_c2.jpg",
+          "price_jpy": 0,
+          "soldOut": false
+        },
+        {
+          "name": "BEIGE (no.41)",
+          "image": "p_bb63ag251_c3.jpg",
+          "price_jpy": 0,
+          "soldOut": false
+        },
+        {
+          "name": "AQUAMARINE (no.74)",
+          "image": "p_bb63ag251_c4.jpg",
+          "price_jpy": 0,
+          "soldOut": false
+        }
+      ],
+      "sizes": []
+    },
+    "image": "p_bb63ag251_c1.jpg",
+    "soldOut": false,
+    "url": "https://www.isseymiyake.com/products/bb63ag251",
+    "orderUrl": "https://madam.chform.co.kr/Customer/orderForm/268",
+    "manual": true,
+    "checkedAt": "2026-12-05T07:21:15.202Z"
+  },
+  {
+    "id": "p_bb63ag402",
+    "name": "바오바오 루센트 예시 · 단일상품 (BB63AG402)",
+    "price": 540000,
+    "options": {},
+    "image": "p_bb63ag402.jpg",
+    "soldOut": false,
+    "url": "https://www.isseymiyake.com/products/bb63ag402",
+    "orderUrl": "https://madam.chform.co.kr/Customer/orderForm/268",
+    "manual": true,
+    "checkedAt": "2026-12-05T07:20:00.346Z"
+  }
+]
